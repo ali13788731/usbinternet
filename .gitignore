@@ -1,0 +1,15 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+
+# Windows app build output
+pc/Peyvand/tools/
+pc/Peyvand/bin/
+pc/Peyvand/obj/
+pc/publish/
+pc/installer/Output/
+
+# Windows installer copied here by CI (embedded in the APK)
+app/src/main/assets/pc/
